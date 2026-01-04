@@ -1,0 +1,22 @@
+/public
+  index.html        ← página principal
+  login.html
+  dashboard.html    ← panel del usuario
+  page.html         ← página pública del usuario
+/style.css
+/app.js
+<h1>Crea tu propia página en minutos</h1>
+<p>Registrate, personalizá y publicá</p>
+<a href="login.html">Empezar gratis</a>
+<input placeholder="Título">
+<textarea placeholder="Descripción"></textarea>
+<input type="color">
+<button>Guardar</button>
+usuarios/
+  uid123/
+    titulo: "Mi página"
+    color: "#ff0000"
+tusitio.com/page.html?user=uid1235
+@media (max-width: 768px) {
+  body { font-size: 16px; }
+}
